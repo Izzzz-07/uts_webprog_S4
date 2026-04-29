@@ -1,0 +1,6 @@
+# Mencegah eksekusi file PHP
+<FilesMatch "\.(php|php3|php4|php5|phtml|pl|cgi)$">
+    Deny from all
+</FilesMatch>
+# Mencegah penjelajahan direktori
+Options -Indexes
